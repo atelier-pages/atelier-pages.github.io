@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>あなたが迎える日は、どれですか。｜節目堂 天然石ブレスレット 先行登録</title>
+<meta name="description" content="迎える日を選ぶと、その日に選ばれる天然石が三つ出ます。鑑定書つき。先行登録(LINE)のご案内です。">
+<meta property="og:title" content="あなたが迎える日は、どれですか。｜節目堂">
+<meta property="og:image" content="og.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--dark:#22162c;--plum:#3e284e;--cream:#f7f3ee;--ink:#241a28;--gold:#c8a860;--gold-l:#e8d296;--gray:#70666e}
+body{background:var(--dark);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;line-height:1.8}
+main{max-width:540px;margin:0 auto;background:var(--cream);padding-bottom:110px}
+.serif{font-family:"Noto Serif JP","Yu Mincho",serif}
+.top{background:radial-gradient(120% 70% at 20% 0%,#6b4f46 0%,var(--plum) 38%,var(--dark) 100%);color:#fff;padding:28px 24px 40px}
+.brand{font-size:20px;color:var(--gold-l);letter-spacing:.12em}
+.brand small{display:block;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;font-size:11.5px;color:#eee;letter-spacing:.06em}
+.ring{display:flex;justify-content:center;gap:-10px;margin:30px 0 26px}
+.ring img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);margin:0 -6px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.top h1{font-size:30px;line-height:1.5;font-weight:700;letter-spacing:.04em}
+.top h1 em{font-style:normal;color:var(--gold-l)}
+.top p{margin-top:14px;font-size:14px;color:#eadfe8}
+.pill{display:inline-block;margin-top:20px;padding:6px 16px;border:1px solid var(--gold);border-radius:999px;font-size:12px;color:var(--gold-l)}
+.pick{padding:34px 20px 10px}
+.h2{text-align:center;font-size:22px;font-weight:700;letter-spacing:.08em}
+.rule{width:44px;height:2px;background:var(--gold);margin:12px auto 20px}
+.days{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.days button{appearance:none;border:1px solid #e3d6bd;background:#fff;border-radius:12px;padding:18px 8px;font:inherit;cursor:pointer;color:var(--ink);box-shadow:0 3px 12px rgba(43,26,51,.07);border-top:3px solid var(--gold)}
+.days button b{display:block;font-family:"Noto Serif JP","Yu Mincho",serif;font-size:18px;letter-spacing:.06em;color:var(--plum)}
+.days button span{display:block;font-size:12px;color:var(--gray);margin-top:2px}
+.days button.on{background:var(--plum);border-color:var(--plum)}
+.days button.on b{color:var(--gold-l)}.days button.on span{color:#eadfe8}
+.hint{text-align:center;font-size:12.5px;color:var(--gray);margin-top:14px}
+#result{display:none;background:var(--dark);color:#fff;padding:34px 20px 36px;margin-top:26px}
+#result .h2{color:var(--gold-l)}
+.card{background:var(--cream);color:var(--ink);border-radius:16px;overflow:hidden;margin-bottom:16px}
+.card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+.card .b{padding:14px 18px 18px;text-align:center}
+.card .n{font-family:"Noto Serif JP","Yu Mincho",serif;font-size:20px;font-weight:700}
+.card .c{font-size:12px;color:#b08f4a;letter-spacing:.1em}
+.card .m{font-size:14px;margin-top:6px}
+.small{font-size:11.5px;color:#c9bfc8;text-align:center;margin-top:6px}
+.line-btn{display:block;background:#06C755;color:#fff;text-align:center;font-weight:700;font-size:17px;text-decoration:none;border-radius:999px;padding:15px 10px;margin-top:20px}
+.again{display:block;text-align:center;margin-top:14px;color:var(--gold-l);font-size:13px;background:none;border:0;font:inherit;width:100%;cursor:pointer;text-decoration:underline}
+.sec{padding:36px 20px}
+.sec p{font-size:14px;color:var(--ink)}
+.lead{text-align:center}
+.cream2{background:#efe6d6}
+.safe li{list-style:none;background:#fff;border-radius:12px;padding:12px 16px;margin-bottom:10px}
+.safe b{display:block;font-size:15px}.safe span{font-size:12.5px;color:var(--gray)}
+.steps{display:flex;gap:8px;margin-top:16px}
+.steps div{flex:1;background:#ece6dc;border-radius:12px;padding:12px 6px;text-align:center;font-size:13px;font-weight:700;line-height:1.5}
+.steps div small{display:block;font-weight:400;color:var(--plum);font-size:11px}
+.caution{font-size:11.5px;color:var(--gray);text-align:center;margin-top:12px}
+.info{padding:36px 20px 24px;font-size:13px}
+.info h2{font-size:16px;margin-bottom:12px;color:var(--plum)}
+.info table{width:100%;border-collapse:collapse;margin-bottom:12px}
+.info th,.info td{border-bottom:1px solid #DDD6CA;padding:8px 4px;text-align:left;vertical-align:top}
+.info th{width:34%;font-weight:600;white-space:nowrap}
+.info a{color:var(--plum)}
+.note{color:var(--gray);font-size:12px;margin:8px 0 16px}
+details{background:#fff;border-radius:8px;padding:12px 14px;margin-bottom:16px}
+summary{cursor:pointer;font-weight:600}
+details h3{font-size:13px;margin:12px 0 4px}
+details ul{padding-left:18px}
+.copy{text-align:center;color:#9A9088;font-size:11px}
+.cta{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(20,16,14,.94);box-shadow:0 -2px 10px rgba(0,0,0,.2);text-align:center;z-index:10}
+.cta a{display:block;max-width:508px;margin:0 auto;background:#06C755;color:#fff;font-weight:700;font-size:17px;text-decoration:none;border-radius:999px;padding:14px 10px}
+.cta small{display:block;font-size:11px;color:#D8CCBC;margin-top:4px}
+</style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','2075610576495131');fbq('track','PageView');
+window.__setsume='';
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a.line-link');
+if(a)fbq('track','Lead',{content_name:'LINE登録',content_category:'stone-quiz',setsume:window.__setsume||'未選択'});});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2075610576495131&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel -->
+</head>
+<body>
+<main>
+
+<section class="top">
+  <div class="brand serif">節目堂<small>鑑定書つき・天然石のブレスレット</small></div>
+  <div class="ring">
+    <img src="citrine.jpg" alt=""><img src="amethyst.jpg" alt=""><img src="lapis.jpg" alt=""><img src="moon.jpg" alt=""><img src="tiger.jpg" alt="">
+  </div>
+  <h1 class="serif">あなたが迎える日は、<br><em>どれですか。</em></h1>
+  <p>石の名前からではなく、迎える日から。<br>下の「日」を押すと、その日に選ばれる石が三つ出ます。</p>
+  <div class="pill">近日発売　｜　LINE登録で先行価格のご案内</div>
+</section>
+
+<section class="pick">
+  <h2 class="h2 serif">迎える日を、ひとつ選ぶ</h2>
+  <div class="rule"></div>
+  <div class="days" id="days">
+    <button data-k="tenshoku"><b>転職の日</b><span>新しい場所へ向かう日に</span></button>
+    <button data-k="juken"><b>受験の日</b><span>積み重ねた時間を、手首に</span></button>
+    <button data-k="kekkon"><b>結婚の日</b><span>ふたりの新しい毎日に</span></button>
+    <button data-k="shussan"><b>出産の日</b><span>新しい家族を迎える日に</span></button>
+    <button data-k="tanjou"><b>生まれた日</b><span>新しい一年の始まりに</span></button>
+    <button data-k="kimeta"><b>自分で決めた日</b><span>何かを始めると決めた日に</span></button>
+  </div>
+  <p class="hint">押すと、すぐ下に三つの石が出ます。</p>
+</section>
+
+<section id="result">
+  <h2 class="h2 serif" id="rtitle"></h2>
+  <div class="rule"></div>
+  <div id="cards"></div>
+  <p class="small">写真は実物（仕入れ先の撮影）。どの石にも鑑定書をお付けします。<br>※効能を保証するものではありません。昔から伝えられてきた意味を、お守りとしてお楽しみください。</p>
+  <a class="line-btn line-link" href="https://lin.ee/6HWW343" id="rline">この三つの石の先行案内を、LINEで受け取る</a>
+  <button class="again" id="again">ほかの日も見る</button>
+</section>
+
+<section class="sec cream2">
+  <h2 class="h2 serif">節目堂のこと</h2>
+  <div class="rule"></div>
+  <p class="lead">人生の節目に身に着ける、天然石のブレスレットのお店です。<br>染色やガラスではない、本物の天然石だけ。<br>59種類の天然石の中から、あなたの日に合う一本を。<br>一本ずつ鑑定書と、石の意味を書いたカードをお付けします。</p>
+</section>
+
+<section class="sec">
+  <h2 class="h2 serif">なぜ、まだ売らずに<br>「先行登録」なの？</h2>
+  <div class="rule"></div>
+  <p class="lead">ほとんどの石は、まだ発売前です。<br>どの日の、どの石から出すかを決める前に、<br>節目に石を選びたい人の声を直接聞きたいからです。</p>
+  <div class="steps"><div><small>STEP 1</small>LINEで<br>登録</div><div><small>STEP 2</small>質問1つに<br>答える<br>（任意）</div><div><small>STEP 3</small>発売日に<br>先行価格を<br>ご案内</div></div>
+  <p class="caution">いただいた声をもとに、発売の中身と価格を決めます。</p>
+</section>
+
+<section class="sec cream2">
+  <h2 class="h2 serif">安心して登録していただくために</h2>
+  <div class="rule"></div>
+  <ul class="safe">
+    <li><b>登録は無料です</b><span>購入の義務はありません。</span></li>
+    <li><b>いつでも解除できます</b><span>LINEをブロックするだけで止まります。</span></li>
+    <li><b>お知らせは月1〜2回まで</b><span>たくさんのメッセージは送りません。</span></li>
+    <li><b>住所やメールアドレスは不要</b><span>LINEの友だち追加だけで完了します。</span></li>
+  </ul>
+  <a class="line-btn line-link" href="https://lin.ee/6HWW343">LINE で先行価格を受け取る</a>
+  <p class="caution">※本ページは先行登録のご案内です。価格はLINEでご案内します。</p>
+</section>
+
+<section class="info">
+  <h2>運営者情報</h2>
+  <table>
+    <tr><th>運営会社</th><td>株式会社L-GM</td></tr>
+    <tr><th>所在地</th><td>神奈川県横浜市都筑区茅ケ崎中央11-5 パスタビル305</td></tr>
+    <tr><th>お問い合わせ</th><td><a href="mailto:setsumedou.stone@l-gm266.info">setsumedou.stone@l-gm266.info</a></td></tr>
+    <tr><th>ページの名称</th><td>節目堂</td></tr>
+  </table>
+  <p class="note">※本ページは先行登録のご案内です。</p>
+  <details>
+    <summary>プライバシーポリシー</summary>
+    <p>株式会社L-GM（以下「当社」）は、本ページの先行登録でお預かりする情報を、次のとおり取り扱います。</p>
+    <h3>1. 取得する情報</h3>
+    <ul><li>LINE公式アカウントの友だち追加により当社が確認できる情報（LINEの表示名など）</li>
+    <li>アンケートでご回答いただいた内容</li></ul>
+    <h3>2. 利用する目的</h3>
+    <ul><li>商品の企画・開発（価格・同梱物などの検討）</li><li>発売のご案内、発売日クーポンのご案内などのお知らせ</li><li>お問い合わせへの対応</li></ul>
+    <h3>3. 第三者への提供</h3><p>法令に基づく場合を除き、ご本人の同意なく第三者に提供することはありません。</p>
+    <h3>4. 管理</h3><p>取得した情報は、不正なアクセス・紛失・漏えいが起きないよう適切に管理します。</p>
+    <h3>5. お知らせの停止</h3><p>LINE公式アカウントをブロックすることで、いつでもお知らせを止めることができます。</p>
+    <h3>6. お問い合わせ</h3><p>株式会社L-GM　<a href="mailto:setsumedou.stone@l-gm266.info">setsumedou.stone@l-gm266.info</a></p>
+    <p>制定日：2026年11月3日</p>
+  </details>
+  <p class="copy">© 2026 株式会社L-GM</p>
+</section>
+
+</main>
+<div class="cta"><a href="https://lin.ee/6HWW343" class="line-link">LINE で先行価格を受け取る</a><small>登録無料・いつでも解除OK</small></div>
+
+<script>
+var S={
+ citrine:{n:"黄水晶（シトリン）",c:"明るい黄色の石",m:"「実り」と「前に進む力」の石として伝えられてきました。"},
+ tiger:{n:"タイガーアイ",c:"金色の光の筋の石",m:"「決断」と「仕事の運」の石として伝えられてきました。"},
+ lapis:{n:"ラピスラズリ",c:"深い青の石",m:"「試練を乗り越える力」の石として伝えられてきました。"},
+ amethyst:{n:"アメジスト（紫水晶）",c:"澄んだ紫の石",m:"「冷静さ」と「真実の愛」の石として伝えられてきました。"},
+ smoky:{n:"スモーキークォーツ（茶水晶）",c:"落ち着いた茶色の石",m:"「地に足をつける」石として伝えられてきました。"},
+ crystal:{n:"水晶（クリアクォーツ）",c:"透明の石",m:"「始まり」の石、どの願いにも合う石として伝えられてきました。"},
+ garnet:{n:"ガーネット",c:"深い赤の石",m:"「実り」と「変わらない想い」の石として伝えられてきました。"},
+ moon:{n:"ムーンストーン",c:"やわらかな乳白色の石",m:"「愛を伝える石」「安産のお守り」として伝えられてきました。"},
+ prehnite:{n:"プレナイト",c:"淡い緑の石",m:"「穏やかさ」の石として伝えられてきました。"}
+};
+var D={
+ tenshoku:{t:"転職の日",s:["citrine","tiger","lapis"]},
+ juken:{t:"受験の日",s:["amethyst","smoky","crystal"]},
+ kekkon:{t:"結婚の日",s:["moon","garnet","amethyst"]},
+ shussan:{t:"出産の日",s:["moon","prehnite","crystal"]},
+ tanjou:{t:"生まれた日",s:["crystal","garnet","citrine"]},
+ kimeta:{t:"自分で決めた日",s:["tiger","lapis","smoky"]}
+};
+var btns=document.querySelectorAll('#days button'),R=document.getElementById('result');
+btns.forEach(function(b){b.addEventListener('click',function(){
+  var d=D[b.dataset.k];btns.forEach(function(x){x.classList.toggle('on',x===b)});
+  window.__setsume=d.t;
+  document.getElementById('rtitle').textContent=d.t+'に選ばれる、三つの石';
+  document.getElementById('cards').innerHTML=d.s.map(function(k,i){var s=S[k];
+    return '<div class="card"><img src="'+k+'.jpg" alt="'+s.n+'のブレスレット"><div class="b"><div class="n">'+s.n+'</div><div class="c">'+s.c+'</div><div class="m">昔から'+s.m+'</div></div></div>'}).join('');
+  document.getElementById('rline').textContent=d.t+'の石の先行案内を、LINEで受け取る';
+  R.style.display='block';R.scrollIntoView({behavior:'smooth',block:'start'});
+  if(window.fbq)fbq('trackCustom','QuizSelect',{setsume:d.t});
+})});
+document.getElementById('again').addEventListener('click',function(){document.querySelector('.pick').scrollIntoView({behavior:'smooth'})});
+</script>
+</body>
+</html>
